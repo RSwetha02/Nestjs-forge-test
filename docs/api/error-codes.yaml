@@ -1,0 +1,22 @@
+version: 0.1.0
+
+errors:
+  - code: VAL-0001
+    httpStatus: 400
+    title: Validation failed
+    when: A query parameter is invalid.
+
+  - code: AUTH-0001
+    httpStatus: 401
+    title: Authentication required
+    when: The request has no valid bearer token.
+
+  - code: RL-0001
+    httpStatus: 429
+    title: Rate limit exceeded
+    when: The caller has exceeded the applicable rate limit.
+
+  - code: GEN-0001
+    httpStatus: 500
+    title: Unexpected error
+    when: An unexpected server error occurs.
